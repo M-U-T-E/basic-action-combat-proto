@@ -2,14 +2,17 @@
 
 A lightweight **Unreal Engine 5.5** C++ and Blueprint action combat prototype featuring combo-based melee combat, socket-driven hitbox tracing, camera lock-on with directional strafing, stamina management, and a multi-state Behavior Tree boss AI with melee, ranged projectile, and charge attacks.
 
-> **Repository scope:** This repo intentionally tracks only the **core C++ systems, configs, Blueprints, AI assets, animation blueprints/blendspaces, UI reticle, input setup, and prototype arena map** (~4.3 MB total). Heavy third-party marketplace packs (Paragon characters, FX Variety Pack, environment packs, etc.) are excluded via [`.gitignore`](.gitignore). See [Rebuilding With Assets](#rebuilding-with-assets) below to plug assets back in.
+> **Repository scope:** This repo intentionally tracks only the **core C++ systems, configs, Blueprints, AI assets, animation blueprints/blendspaces, UI reticle, input setup, prototype arena map, and showcase GIF** (~10.5 MB total). Heavy third-party marketplace packs (Paragon characters, FX Variety Pack, environment packs, etc.) are excluded via [`.gitignore`](.gitignore). See [Rebuilding With Assets](#rebuilding-with-assets) below to plug assets back in.
 
 ---
 
 ## Showcase
 
-<!-- TODO: Replace this placeholder with the showcase video link/embed once uploaded -->
-_Showcase video coming soon._
+<p align="center">
+  <img src="docs/combat_demo.gif" alt="Action Combat Prototype Showcase (muted GIF)" width="720" />
+</p>
+
+_Demonstrates target lock-on with directional strafing, combo melee attacks with socket-based hitbox trace debug visualization (green = hit, red = miss), and boss AI state transitions (`Range`, `Charge`, `Melee`)._
 
 ---
 
@@ -172,6 +175,7 @@ Uses Unreal's **Enhanced Input** plugin (`IMC_Default`):
 
 ```text
 ActionCombat.uproject          # UE 5.5 project descriptor
+docs/combat_demo.gif           # Muted gameplay showcase GIF embedded in README
 Config/                        # Engine, rendering (Lumen/VSM/DX12), custom 'Fighter' trace channel, input config
 Source/ActionCombat/
 ├── Public/ & Private/
