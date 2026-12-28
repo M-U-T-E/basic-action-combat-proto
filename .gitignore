@@ -1,0 +1,70 @@
+# Unreal Engine generated & build artifacts
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Makefile
+*.sln
+*.code-workspace
+*.xcworkspace
+*.xcodeproj
+.vsconfig
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.pdb
+*.obj
+
+# IDE & local tooling
+/.idea/
+/.vscode/
+/.ignore
+/Plugins/
+/Source/**/shadertoolsconfig.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Allowlist strategy for Content/:
+# Only track primary ActionCombat prototype assets (excluding multi-GB marketplace
+# packs like ParagonGrux, ParagonGreystone, InfinityBlade, Megascans, FXVarietyPack,
+# and unused legacy folders like _Core, Blueprints, Niagara, Sound, etc.).
+/Content/*
+
+!/Content/Animations/
+
+!/Content/Characters/
+/Content/Characters/*
+!/Content/Characters/BP_Boss.uasset
+!/Content/Characters/BP_Projectile.uasset
+!/Content/Characters/AI/
+
+!/Content/UI/
+/Content/UI/*
+!/Content/UI/WBP_Lockon.uasset
+!/Content/UI/26_-_lockon.uasset
+
+!/Content/ThirdPerson/
+/Content/ThirdPerson/*
+!/Content/ThirdPerson/Blueprints/
+!/Content/ThirdPerson/Input/
+/Content/ThirdPerson/Input/*
+!/Content/ThirdPerson/Input/IMC_Default.uasset
+!/Content/ThirdPerson/Input/Actions/
+/Content/ThirdPerson/Input/Actions/*
+!/Content/ThirdPerson/Input/Actions/IA_Attack.uasset
+!/Content/ThirdPerson/Input/Actions/IA_Jump.uasset
+!/Content/ThirdPerson/Input/Actions/IA_Lockon.uasset
+!/Content/ThirdPerson/Input/Actions/IA_Look.uasset
+!/Content/ThirdPerson/Input/Actions/IA_Move.uasset
+!/Content/ThirdPerson/Input/Actions/IA_Sprint.uasset
+!/Content/ThirdPerson/Maps/
+
+!/Content/__ExternalActors__/
+!/Content/__ExternalObjects__/
+!/Content/LevelPrototyping/
